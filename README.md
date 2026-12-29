@@ -1,2 +1,2 @@
 # DCheck-V1.9
-What's new? Borderless skeuomorphic header, tactile animated click buttons with sound, live sector map, automatic Debug sector/crash logs &amp; 4 new easter eggs.
+This program helps determine the actual capacity of a flash drive/disk by formatting it and filling it with data; if any issues arise, it will notify you.
